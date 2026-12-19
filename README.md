@@ -2,6 +2,12 @@
 
 A 4-wheel robot car that drives forward on its own and avoids obstacles. An ultrasonic sensor on a servo watches the road ahead. When something gets closer than 35 cm, the robot stops, backs up a little, looks right and left, and turns toward the side with more free space.
 
+## Demo
+
+![Robot driving on its own](media/demo.gif)
+
+[Watch the full video (MP4)](media/demo.mp4)
+
 ## Parts
 
 - Arduino Uno
